@@ -638,6 +638,100 @@ const REPOS = [
       },
     ],
   },
+  {
+    name: "Sorry-Im-Salty / HouseholdBudget",
+    role: "Solo Developer",
+    period: "2026",
+    meta: "iOS app",
+    languages: ["Swift", "SwiftUI", "Core Data", "CloudKit"],
+    url: "https://github.com/Sorry-Im-Salty/HouseholdBudget",
+    summary:
+      "An iOS household finance app for two people: a shared budget that syncs between partners.",
+    projects: [
+      {
+        title: "Shared Household Budget",
+        scope: "iOS",
+        tag: "Mobile App",
+        year: "2026",
+        summary:
+          "SwiftUI app with Core Data and CloudKit sharing (private + shared stores via CKShare) so two " +
+          "people share one budget. Unit-tested budget and recurrence services, a dashboard with Swift " +
+          "Charts, item timeline, notifications, and device pairing.",
+        highlights: [
+          "CloudKit private + shared stores (CKShare) for two-person sync",
+          "Unit-tested budget & recurrence services",
+          "Dashboard with Swift Charts and item timeline",
+          "Notifications and device pairing",
+        ],
+        stack: ["Swift", "SwiftUI", "Core Data", "CloudKit"],
+        commits: [
+          "Initial commit: Household Budget iOS app (Phase 1)",
+        ],
+      },
+    ],
+  },
+  {
+    name: "Sorry-Im-Salty / soccer-betting",
+    role: "Solo Developer",
+    period: "2026",
+    meta: "3 commits",
+    languages: ["Python"],
+    url: "https://github.com/Sorry-Im-Salty/soccer-betting",
+    summary:
+      "A soccer betting analysis tool (analysis only, AUD): statistical models that detect value bets.",
+    projects: [
+      {
+        title: "Value-Betting Model",
+        scope: "Python",
+        tag: "Data / Modelling",
+        year: "2026",
+        summary:
+          "A Dixon-Coles club model plus an Elo-anchored World Cup model with value detection, Kelly " +
+          "staking and backtesting, persisting results to SQLite.",
+        highlights: [
+          "Dixon-Coles club + Elo World Cup models",
+          "Value detection with Kelly staking",
+          "Backtesting with SQLite persistence",
+        ],
+        stack: ["Python", "SQLite"],
+        commits: [
+          "docs: record totals backtest result + SQLite persistence",
+          "fix(run.ps1): keep launcher ASCII-only",
+        ],
+      },
+    ],
+  },
+  {
+    name: "teehee175 / swyftx",
+    role: "Contributor",
+    period: "2026",
+    meta: "Python / TS",
+    languages: ["Python", "TypeScript"],
+    url: "https://github.com/teehee175/swyftx",
+    summary:
+      "A crypto trading/backtesting app. I fixed the backtest asset universe and tradability filters.",
+    projects: [
+      {
+        title: "Backtest Asset Universe Fix",
+        scope: "backtesting",
+        tag: "Trading / Backtest",
+        year: "2026",
+        summary:
+          "Cleaned up the tradable-asset list and backtest data: excluded buy-disabled assets and added " +
+          "a backtestable filter restricting to the Kraken-AUD universe (the only candle source), so coins " +
+          "with no Kraken-AUD pair stop appearing.",
+        highlights: [
+          "Exclude buy-disabled assets from the tradable universe",
+          "Opt-in backtestable filter (Kraken-AUD only)",
+          "Fixed backtest data and strategy results",
+        ],
+        stack: ["Python", "TypeScript"],
+        commits: [
+          "Cleanse backtest asset list and fix backtest data/strategy",
+        ],
+      },
+    ],
+  },
 ];
 
 // A condensed timeline pulled from the commit history.
